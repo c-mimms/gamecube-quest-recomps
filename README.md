@@ -6,6 +6,12 @@ Native ports of GameCube games to the Meta Quest 3 and 3S, with mixed reality an
 
 Do not share the APK, the `build` folder or the `disc` folder. They contain code and data from the game.
 
+| [Luigi's Mansion](luigis-mansion/) | [Super Monkey Ball](super-monkey-ball/) | [Pikmin](pikmin/) | [Nightfire](nightfire/) |
+|---|---|---|---|
+| <img src="luigis-mansion/screenshot.png" width="200" alt="Luigi's Mansion"> | <img src="super-monkey-ball/screenshot.png" width="200" alt="Super Monkey Ball"> | <img src="pikmin/screenshot.png" width="200" alt="Pikmin"> | <img src="nightfire/screenshot.png" width="200" alt="Nightfire"> |
+
+*Screenshots come from the Mac test builds. Black areas show your room on the headset, except in Nightfire.*
+
 ## Games
 
 | Folder | Game | Disc ID (USA, revision 0) | What you get |
@@ -79,4 +85,4 @@ This is a fan project. It is not affiliated with or endorsed by Nintendo, Sega, 
 
 ## License
 
-The code in this repository is under the [MIT License](LICENSE). The license does not cover the games or anything built from their disc images.
+The code in this repository is under the [MIT License](LICENSE). The license does not cover the games, the screenshots of them, or anything built from their disc images.

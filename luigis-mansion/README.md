@@ -1,5 +1,9 @@
 # Luigi's Mansion
 
+![Luigi's Mansion running in the port](screenshot.png)
+
+*From the Mac test build, one eye. On the headset, your room shows where the image is black.*
+
 Luigi's Mansion on the Quest, as a 3D window in your room, a miniature dollhouse, a floating screen or full VR. The build also makes a picture frame, Boos and paintings from the models on your disc.
 
 You need your own disc image of **Luigi's Mansion (USA, `GLME01`, revision 0)** in `.iso`, `.gcm` or `.rvz` format. First follow [Set up once](../README.md#set-up-once). Run every command below from this folder.

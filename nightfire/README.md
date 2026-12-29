@@ -1,5 +1,9 @@
 # 007 Nightfire
 
+![Nightfire running in the port](screenshot.png)
+
+*From the Mac test build, one eye.*
+
 007: Nightfire in stereo VR. Guns sit in your hands and fire where they point. Driving levels play on a floating screen.
 
 You need your own disc image of **007 Nightfire (USA, `GO7E69`, revision 0)** in `.iso`, `.gcm` or `.rvz` format. First follow [Set up once](../README.md#set-up-once). Run every command below from this folder.

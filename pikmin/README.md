@@ -1,5 +1,9 @@
 # Pikmin
 
+![Pikmin running in the port](screenshot.png)
+
+*From the Mac test build, one eye. On the headset, your room shows where the image is black.*
+
 Pikmin with each area as a miniature garden in your room. Point your controller at the ground to throw Pikmin and blow the whistle.
 
 You need your own disc image of **Pikmin (USA, `GPIE01`, revision 0)** in `.iso`, `.gcm` or `.rvz` format. First follow [Set up once](../README.md#set-up-once). Run every command below from this folder.

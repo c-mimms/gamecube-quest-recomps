@@ -1,5 +1,9 @@
 # Super Monkey Ball
 
+![Super Monkey Ball running in the port](screenshot.png)
+
+*From the Mac test build, one eye. On the headset, your room shows where the image is black.*
+
 Super Monkey Ball with each course floating in your room. Grab the course and tilt it with your hands, or use the thumbstick. The build translates the main program and the 11 modules that hold the menus and party games.
 
 You need your own disc image of **Super Monkey Ball (USA, `GMBE8P`, revision 0)** in `.iso`, `.gcm` or `.rvz` format. First follow [Set up once](../README.md#set-up-once). Run every command below from this folder.
