@@ -1,0 +1,19 @@
+# Pikmin (GPIE01, USA) HLE hooks from /dataDir/build.map
+801f7234 OSSaveContext
+801f72b4 OSLoadContext
+801f73b8 OSInitContext
+801f77e8 OSReport
+801f7868 OSPanic
+80041564 CullFrustumIsPointVisible
+8004258c CullFrustumUpdateViewPlanes
+8002fcd4 BaseShapeDrawCulled
+80094190 FastGridAiCulling
+80094338 FastGridAiCullingLarge
+800943f0 FastGridDoCulling
+80146b08 BTekiCullableCenter
+80146b28 BTekiCullableSphere
+80019f20 JacStopDemoSound
+8001d420 JacStreamStartPlay
+800febf8 NaviRefresh
+800fb390 NaviCallPikis
+801080dc NaviThrowProcAnimMsg

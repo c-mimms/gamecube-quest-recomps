@@ -1,0 +1,14 @@
+# Super Monkey Ball (GMBE8P) HLE function hooks
+800c3728 OSSaveContext
+800c37a8 OSLoadContext
+800c3c20 OSReport
+800c3ca0 OSPanic
+800c6b64 OSLink
+800c6f70 OSUnlink
+80054ff0 BgDrawSky
+80055028 BgDrawMain
+80020db4 TestWorldSphereInFrustum
+80020eb4 TestSphereInFrustum
+80020fd0 TestScaledSphereInFrustum
+8006fcd0 GoalBagCameraAlpha
+80069454 ItemSelectLodModel

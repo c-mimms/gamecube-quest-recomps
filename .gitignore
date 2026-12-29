@@ -1,0 +1,15 @@
+# Game data and anything generated from it must never be committed.
+disc/
+build/
+sdk/
+*.iso
+*.gcm
+*.rvz
+*.dol
+*.elf
+*.rel
+*.raw
+*.apk
+*.zip
+__pycache__/
+.DS_Store

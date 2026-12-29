@@ -1,0 +1,8 @@
+# Function hooks for Luigi's Mansion (USA, GLME01) main.dol.
+# Format: <hex_addr> <hle_name>
+801dba70 OSSaveContext
+801dbaf0 OSLoadContext
+801dbbf4 OSInitContext
+80189054 AudioReady
+80008d58 CamFrustum
+80009148 CamOffscreen

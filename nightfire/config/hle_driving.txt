@@ -1,0 +1,8 @@
+801cf090 OSInitContext
+801cef4c OSLoadContext
+801ceecc OSSaveContext
+801cf5ec OSReport
+801d1048 RealMode
+801cf66c OSPanic
+80205868 RunElf
+80205a6c RunElf
