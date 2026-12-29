@@ -2,6 +2,8 @@
 
 Native ports of GameCube games to the Meta Quest 3 and 3S, with mixed reality and VR views.
 
+I built these projects with AI tools. I'm sharing them as is, with no guarantees about the quality of the work.
+
 **This repository contains no game files.** You need your own disc image of each game. The build translates the program on your disc into C on your computer, then compiles it into an Android app (APK).
 
 Do not share the APK, the `build` folder or the `disc` folder. They contain code and data from the game.
@@ -82,6 +84,13 @@ Each game folder is complete on its own, so a fix in one game does not change an
 ## Legal
 
 This is a fan project. It is not affiliated with or endorsed by Nintendo, Sega, Electronic Arts or any other rights holder. All game names and trademarks belong to their owners. Only use disc images that you made from discs you own, where your local law allows it.
+
+## Acknowledgments
+
+- [OpenSpyGame](https://codeberg.org/RyanJGray/OpenSpyGame) by RyanJGray: its PlayStation 2 symbol lists helped us find Nightfire's functions.
+- [Dolphin](https://dolphin-emu.org): years of work on documenting GameCube hardware.
+- [Xelee](https://github.com/rhythmerc/xelee) and [Quest Ports](https://questports.com): ideas for how GameCube games can work on Quest.
+- Built with [SDL](https://libsdl.org), [Zstandard](https://github.com/facebook/zstd), the [Khronos OpenXR loader](https://github.com/KhronosGroup/OpenXR-SDK-Source), the Android NDK, and the Aileron font through [Pillow](https://python-pillow.org).
 
 ## License
 
