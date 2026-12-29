@@ -33,7 +33,7 @@ The port also translates two other programs on the disc. These are the values fr
 ./build.sh
 ```
 
-This translates the game into C in `build/gen/` and builds the Mac test program. The first build takes several minutes.
+This translates the game into C in `build/gen/` and builds the Mac test program. The build takes under a minute on an Apple silicon Mac.
 
 ```bash
 ./quest/build.sh

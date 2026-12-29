@@ -26,7 +26,7 @@ A different value means you have a different version, and the port will probably
 ./build.sh
 ```
 
-This translates the game into C in `build/gen/` and builds the Mac test program. The first build takes several minutes.
+This translates the game into C in `build/gen/` and builds the Mac test program. The build takes under a minute on an Apple silicon Mac.
 
 ```bash
 ./quest/build.sh
