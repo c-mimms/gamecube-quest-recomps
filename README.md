@@ -76,3 +76,7 @@ Each game folder is complete on its own, so a fix in one game does not change an
 ## Legal
 
 This is a fan project. It is not affiliated with or endorsed by Nintendo, Sega, Electronic Arts or any other rights holder. All game names and trademarks belong to their owners. Only use disc images that you made from discs you own, where your local law allows it.
+
+## License
+
+The code in this repository is under the [MIT License](LICENSE). The license does not cover the games or anything built from their disc images.
