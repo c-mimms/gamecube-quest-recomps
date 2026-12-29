@@ -92,6 +92,18 @@ This is a fan project. It is not affiliated with or endorsed by Nintendo, Sega, 
 - [Xelee](https://github.com/rhythmerc/xelee) and [Quest Ports](https://questports.com): ideas for how GameCube games can work on Quest.
 - Built with [SDL](https://libsdl.org), [Zstandard](https://github.com/facebook/zstd), the [Khronos OpenXR loader](https://github.com/KhronosGroup/OpenXR-SDK-Source), the Android NDK, and the Aileron font through [Pillow](https://python-pillow.org).
 
+## Similar efforts
+
+Other people are working on these games in VR and AR. These projects do not use their code.
+
+- [DolphinXR](https://github.com/iChris4/dolphinXR): an emulator that runs GameCube and Wii games in VR, including standalone on Quest.
+- [Project Honeydew](https://questports.com/ports/pikmin-vr): a Pikmin VR mod with a Quest 3 build.
+- [A Quest 3 version of Luigi's Mansion](https://github.com/rob646464/luigis-mansion-recompiled/issues/77), based on Luigi's Mansion Recompiled. Not released when I checked on December 29, 2026.
+- [Luigi's Mansion VR for Apple Vision Pro](https://github.com/edgytoast/avp-ports-index/pull/84).
+- [A Quest 3 version of 007: Nightfire](https://github.com/YodaMMM/NightfirePort/issues/10), based on NightfirePort. Not released when I checked on December 29, 2026.
+
+I knew about DolphinXR and Project Honeydew from early research. I did not know about the other three until I was getting ready to share this.
+
 ## License
 
 The code in this repository is under the [MIT License](LICENSE). The license does not cover the games, the screenshots of them, or anything built from their disc images.
