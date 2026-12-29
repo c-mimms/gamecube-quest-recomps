@@ -2,6 +2,7 @@
 # Recompile Luigi's Mansion (main.dol) and build the macOS binary build/luigis-mansion.
 set -e
 cd "$(dirname "$0")"
+mkdir -p build
 obj=build/obj
 out=build/luigis-mansion
 python3 tools/recomp.py disc/sys/main.dol build/gen config/hle.txt | tee build/recomp.log
