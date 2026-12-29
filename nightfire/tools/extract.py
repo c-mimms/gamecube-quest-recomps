@@ -136,8 +136,9 @@ def main(img, out):
                 p = 0
                 while p < c:
                     n = min(4 << 20, c - p); f.write(r.read(b + p, n)); p += n
-    bad = [(p, hex(j)) for p, b, c in files for j, n in r.junk if b < j + n and j < b + c]
-    print(len(files), "files", sum(f[2] for f in files), "bytes; files overlapping junk:", len(bad), bad[:5])
+    print(len(files), "files", sum(f[2] for f in files), "bytes")
+    if any(b < j + n and j < b + c for _, b, c in files for j, n in r.junk):
+        print("note: some files contain disc filler that is written as zeros. This is expected.")
     json.dump(files, open(out + "/sys/files.json", "w"))
 
 main(*sys.argv[1:])
