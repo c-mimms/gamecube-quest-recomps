@@ -77,6 +77,8 @@ Start **Pikmin AR** from **Library → Unknown Sources** on the headset.
 python3 tools/test_pikmin.py
 ```
 
+This test needs a Pikmin save in `build/memcard.raw`. Without one, it fails at the first step because its scripted button presses do not reach a level. This does not affect building or playing the game.
+
 ## If something goes wrong
 
 The app writes a log next to the game files:
