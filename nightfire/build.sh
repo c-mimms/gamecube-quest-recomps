@@ -5,6 +5,7 @@ set -e
 cd "$(dirname "$0")"
 obj=build/obj; obj_drv=build/obj-drv; out=build/nightfire; extra=()
 if [[ $1 == watch ]]; then obj=build/obj-watch; obj_drv=build/obj-drv-watch; out=build/nightfire-watch; extra=(-DWATCH_WRITES); fi
+mkdir -p build
 python3 tools/recomp.py disc/files/Nightfire.elf build/gen config/hle.txt | tee build/recomp.log
 python3 tools/recomp.py disc/files/driving.elf build/gen-drv config/hle_driving.txt drv_ | tee build/recomp-drv.log
 python3 tools/font.py build/gen/font.h
